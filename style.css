@@ -1,0 +1,184 @@
+:root {
+  --cor-1: #e8aeb7;
+  --cor-2: #9381ff;
+  --cor-3: #b8b8ff;
+  --cor-4: #f8f7ff;
+  --cor-5: #ffeedd;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2%;
+}
+
+/* Card Styles */
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+  border-radius: 10px;
+  overflow: hidden;
+  gap: 20px;
+  height: 1080px;
+  width: 1920px;
+}
+
+.card header {
+  margin: 0;
+  padding: 10px;
+}
+
+.card header h1 {
+  margin: 0;
+  padding: 0;
+}
+
+.card main {
+  padding: 20px;
+}
+
+/* Header */
+
+.hr-solido {
+  border: 0;
+  border-top: 1px solid #eeeeee;
+}
+
+#title {
+  padding: 20px;
+}
+
+/* Body */
+
+/* Formulário */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* Inputs */
+
+.form-row {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.form-item {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 2px;
+}
+
+.form-item input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  font-family: "Roboto", sans-serif;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.form-item input:focus {
+  border-color: var(--cor-5);
+  outline: none;
+  box-shadow: 0 0 0 1px rgba(255, 140, 102, 0.2);
+}
+
+/* Botões */
+
+.buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  flex: 1;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.buttons button,
+#remove-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buttons #clear-button {
+  color: rgb(0, 0, 0);
+  background-color: var(--cor-5);
+}
+
+#remove-button {
+  color: rgb(0, 0, 0);
+  background-color: var(--cor-1);
+}
+
+.buttons #register-button {
+  color: rgb(0, 0, 0);
+  background-color: var(--cor-3);
+}
+
+.buttons #clear-button,
+#remove-button,
+.buttons #register-button {
+  transition:
+    opacity 0.2s ease-in-out,
+    transform 0.2s ease-in-out;
+}
+
+.buttons #clear-button:hover,
+#remove-button:hover,
+.buttons #register-button:hover {
+  opacity: 0.8;
+}
+
+/* Tabela */
+
+table {
+  border-collapse: collapse;
+  flex-direction: column;
+  width: 100%;
+}
+
+table caption {
+  text-align: left;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 5px;
+  width: 200px;
+  font-size: larger;
+}
+
+th {
+  background-color: var(--cor-3);
+}
+
+#semDadosTexto {
+  font-style: italic;
+}
+
+.leftName {
+  text-align: left;
+  font-family: monospace;
+}
+
+.centerName {
+  text-align: center;
+  font-family: monospace;
+}
+
+.rightName {
+  text-align: right;
+  font-family: monospace;
+}

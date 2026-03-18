@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Vendas</title>
+  </head>
+  <body>
+    <div class="card">
+      <header>
+        <h1 id="title">Formulário para registrar vendas</h1>
+      </header>
+
+      <hr class="hr-solido" />
+
+      <main>
+        <form id="form-vendas">
+          <div class="form-row">
+            <div class="form-item">
+              <label for="nomeVendedor">Nome do vendedor</label>
+              <input name="nomeVendedor" type="text" id="nomeVendedor" required />
+            </div>
+
+            <div class="form-item">
+              <label for="valorVenda">Valor da venda</label>
+              <input name="valorVenda" type="text" id="valorVenda" pattern="^\d+$" title="Insira apenas números" required />
+            </div>
+          </div>        
+
+          <footer class="buttons">
+            <button type="reset" id="clear-button" onclick="limparTabela()">Limpar</button>
+            <button type="submit" id="register-button">Registrar</button>
+          </footer>
+        </form>
+
+        <hr class="hr-solido" />
+
+        <table id="tabela-vendas">
+          <caption>
+            <h2>
+              Lista de vendas
+            </h2>
+          </caption>
+
+          <thead>
+            <tr>
+              <th class="leftName" scope="col">ID</th>
+              <th class="leftName" scope="col">Vendedor</th>
+              <th class="rightName" scope="col">Valor</th>
+              <th class="rightName" scope="col">Desconto (em real)</th>
+              <th class="rightName" scope="col">Valor Final</th>
+              <th class="centerName" scope="col">Ações</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr class="semDados">
+              <td scope="row" id="semDadosTexto" class="leftName" colspan="6">Não há vendas registradas</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>Quantidade de vendas: <span id="quantidade-vendas">0</span></p>
+
+      </main>
+    </div>
+  </body>
+
+  <script src="script.js"></script>
+</html>
